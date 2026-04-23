@@ -1,0 +1,9 @@
+# Static Site no Render — repositório que contém **só** ficheiros estáticos (saída de
+# `npm run preparar-unified-render`). Não precisa de Node no servidor.
+# https://render.com/docs/static-sites
+services:
+  - type: web
+    name: portfolio-unified
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: .
